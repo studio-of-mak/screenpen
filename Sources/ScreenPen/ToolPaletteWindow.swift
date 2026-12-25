@@ -419,6 +419,7 @@ private final class PaletteToolButton: NSButton {
         image = NSImage(systemSymbolName: symbolName, accessibilityDescription: title)?
             .withSymbolConfiguration(.init(pointSize: 12, weight: .medium))
         imagePosition = .imageLeading
+        imageHugsTitle = true
         imageScaling = .scaleProportionallyDown
         isBordered = false
         font = .systemFont(ofSize: 10, weight: .medium)
